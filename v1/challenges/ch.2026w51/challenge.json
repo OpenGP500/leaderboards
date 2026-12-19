@@ -1,0 +1,55 @@
+{
+ "format": "gp500remake/challenge",
+ "format_version": "1.0",
+ "id": "ch.2026w51",
+ "title": "Phillip Island",
+ "starts": "2026-12-13T23:00:00Z",
+ "ends": "2026-12-21T00:00:00Z",
+ "session": "time_trial",
+ "mode": "classic",
+ "sim": "gp500/sim/4",
+ "track": {
+  "id": "c12",
+  "hash": "e199bd7d9120c77225b98acac0c1f5ae43bc0873727dd065ff4340653ae7a850",
+  "algorithm": "gp500/track-sim/2"
+ },
+ "bike": {
+  "id": "b06",
+  "hash": "081b368e6b09a1e7247104b829ad192813d15a3e3405ae68a210dc7ba5fc35cb",
+  "algorithm": "gp500/phys/1"
+ },
+ "season": null,
+ "rules": {
+  "disable_quickpits": false,
+  "ignore_black_flags": false,
+  "ignore_cut_corners": false,
+  "only_manualgears": false,
+  "only_onbikeview": false,
+  "only_simulation": false,
+  "retire_ai": true,
+  "serious_cut_corners": false
+ },
+ "aids": {
+  "physics_level": "free",
+  "automatic_braking": false,
+  "automatic_gearbox": "free",
+  "rider_leaning": "free",
+  "brake_mode": "free"
+ },
+ "handling": "standard",
+ "refreshes_allowed": [],
+ "setup": "free",
+ "weather": "sunny",
+ "mods": [],
+ "message": {
+  "es": "Phillip Island, penúltima cita del 98. Rarroo ganó el anterior por 96 milésimas: ¿quién manda esta semana?",
+  "en": "Phillip Island, the 1998 penultimate round. Rarroo won the last one by 0.096 s: who rules this week?"
+ },
+ "image": {
+  "sha256": "03a6f3790d363f901d2a22873503629cf22d835120267565e84376bca84bd8cb",
+  "type": "image/jpeg",
+  "w": 1024,
+  "h": 512,
+  "bytes": 252972
+ }
+}
